@@ -1,0 +1,40 @@
+# 04 — Cyber Essentials Plus Readiness Guide
+
+A concise readiness guide covering the **5 core technical controls** assessed under **Cyber Essentials / Cyber Essentials Plus**—designed for quick pre-audit self-checks.
+
+---
+
+## The 5 Core Controls Checklist
+
+### 1. Firewalls
+- [ ] Boundary firewalls/cloud security groups block all inbound traffic by default except documented business ports (`80`, `443`).
+- [ ] Administrative interfaces (SSH `22`, RDP `3389`, database ports) are **never** exposed to `0.0.0.0/0` — restricted to VPN or approved IPs.
+- [ ] Default router/firewall admin passwords are changed and MFA is enabled where supported.
+- [ ] Host-based firewalls are enabled on all laptops and workstations.
+
+### 2. Secure Configuration
+- [ ] Unnecessary software, unused browser extensions, and default guest accounts are removed/disabled.
+- [ ] Auto-run / auto-play features are disabled on user endpoints.
+- [ ] Password policies enforce minimum length, no common passwords, and account lockout / brute-force throttling.
+- [ ] Screen auto-lock is enforced after short inactivity.
+
+### 3. User Access Control
+- [ ] Standard user accounts are used for daily work—no day-to-day browsing/email under local admin privileges.
+- [ ] Separate, dedicated admin accounts exist for administrative tasks only.
+- [ ] **MFA** is enforced on all cloud services, email, VPN, and administrative portals.
+- [ ] Joiner / Mover / Leaver (JML) process disables departing staff accounts on the same day.
+
+### 4. Malware Protection
+- [ ] Up-to-date anti-malware / EDR agent is active on every in-scope workstation and server with real-time scanning enabled.
+- [ ] Automatic signature/engine updates are enforced centrally.
+- [ ] Application allowlisting or browser/email filtering is configured where practical.
+
+### 5. Security Update Management (Patching)
+- [ ] All operating systems, browsers, and applications are **vendor-supported** (no End-of-Life software in scope).
+- [ ] Critical and High security updates are applied within **14 days** of release.
+- [ ] Automated patch deployment is enabled and verified with sample endpoint checks prior to audit day.
+
+---
+
+## Pre-Audit Verification Tip
+Before booking the external assessor, sample **2–3 representative devices** per OS (e.g., Windows, macOS, mobile) and verify patching, firewall status, EDR health, and non-admin daily accounts directly.
