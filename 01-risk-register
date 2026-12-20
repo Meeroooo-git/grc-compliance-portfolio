@@ -1,0 +1,35 @@
+# 01 — Risk Register & Scoring Matrix
+
+A template **Information Security Risk Register** showing how technical findings, operational gaps, and open CVEs are scored, assigned to owners, and tracked honestly through remediation.
+
+> **Disclaimer:** All risk IDs, assets, and findings below are **100% simulated** examples for demonstration.
+
+---
+
+## 1. Risk Scoring Matrix (`Likelihood × Impact`)
+
+Each risk is scored on a **1–5 scale** for both **Likelihood** and **Impact**:
+* **Score = Likelihood × Impact** (`1–25`)
+* **1–5:** Low (`Monitor`)
+* **6–11:** Medium (`Plan Remediation`)
+* **12–19:** High (`Prioritize Remediation`)
+* **20–25:** Critical (`Immediate Action Required`)
+
+---
+
+## 2. Sample Risk Register
+
+| Risk ID | Asset / Scope | Risk Description | Likelihood (1–5) | Impact (1–5) | Inherent Score | Rating | Planned Mitigation | Owner | Status |
+| :--- | :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
+| **RSK-001** | `web-portal-prod` | Open CVE in third-party web library pending upstream patch validation | 4 | 4 | **16** | **High** | Apply WAF virtual patch; upgrade dependency after staging regression test | Engineering Lead | **Open — Remediation In Progress** |
+| **RSK-002** | `ssh-bastion` | Password-based SSH auth still enabled on non-prod server | 4 | 3 | **12** | **High** | Enforce SSH key-only auth (`PasswordAuthentication no`) and restrict CIDR to VPN | Infrastructure | **Open — Scheduled** |
+| **RSK-003** | `email-domain` | DMARC policy currently set to `p=none` (monitoring only) | 3 | 3 | **9** | **Medium** | Validate legitimate mail senders, then move to `p=quarantine` / `p=reject` | IT Security | **Open — Monitoring** |
+| **RSK-004** | `cloud-iam` | Shared service account used by multiple automated scripts | 3 | 4 | **12** | **High** | Replace shared account with scoped, individual IAM roles and key rotation | DevSecOps | **Open — Review** |
+| **RSK-005** | `backup-storage` | Quarterly backup restoration test not yet documented for current cycle | 2 | 5 | **10** | **Medium** | Execute restore drill in isolated sandbox and archive signed evidence log | Operations | **Open — Pending Test** |
+
+---
+
+## 3. Governance Rules Applied
+1. **Never mark a CVE or finding as "Closed" before verification:** Status changes to `Closed` only after a re-scan or evidence check confirms remediation.
+2. **Every risk needs a named owner:** Unassigned risks stall during audits.
+3. **Separate Inherent vs. Residual Risk:** Track both the raw risk before controls and the reduced risk after mitigations are verified.
