@@ -1,0 +1,31 @@
+# 03 — GDPR & Cookie Consent Readiness Checklist
+
+A practical readiness checklist designed for **startups, SMEs, and client websites** to validate privacy transparency, lawful cookie handling, and basic GDPR hygiene before launch.
+
+> **Disclaimer:** This checklist is for educational and operational readiness purposes only and does **not** constitute formal legal advice.
+
+---
+
+## 1. Cookie Banner & Tracking Verification
+- [ ] **Prior Consent:** Non-essential cookies (analytics, marketing, retargeting pixels) do **not** fire before the user clicks **Accept**.
+- [ ] **Equal Choice:** "Reject All" / "Decline" button is just as visible and accessible as "Accept All" (no dark patterns).
+- [ ] **Granular Preferences:** Users can toggle categories (Essential, Analytics, Marketing) individually.
+- [ ] **Easy Withdrawal:** A persistent footer link or floating icon allows users to change or withdraw consent at any time.
+- [ ] **Browser Check:** Verified in an Incognito window using DevTools (`Application → Cookies` and `Network` tab) before and after declining.
+
+---
+
+## 2. Privacy Notice & Legal Pages
+- [ ] **Accessible Link:** Privacy Policy and Cookie Policy are linked in the website footer on every page.
+- [ ] **Plain Language:** Clearly states *what* data is collected, *why* (purpose & lawful basis), *how long* it is kept, and *who* it is shared with (e.g., hosting, email, analytics vendors).
+- [ ] **Contact Details:** Includes a working contact email for privacy inquiries / Data Subject Access Requests (DSARs).
+- [ ] **Third-Party Tools Listed:** Covers embedded services such as Google Analytics, CRM forms, payment processors, and chat widgets.
+
+---
+
+## 3. Forms, Email & Data Minimization
+- [ ] **Collect Only What's Needed:** Contact and lead forms request minimal fields (no unnecessary personal data).
+- [ ] **Unchecked Marketing Opt-In:** Newsletter/marketing checkboxes are **unchecked by default**.
+- [ ] **Secure Transmission:** All forms submit over HTTPS (TLS 1.2+).
+- [ ] **Access Hygiene:** Form submissions stored in email/CMS are restricted to authorized team members only.
+- [ ] **Data Retention Rule:** Old leads/inquiries are periodically reviewed and deleted when no longer needed.
